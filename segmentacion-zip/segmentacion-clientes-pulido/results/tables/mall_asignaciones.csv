@@ -1,0 +1,201 @@
+CustomerID,Gender,Age,Annual Income (k$),Spending Score (1-100),true_segment,cluster,segmento
+1,Male,49,57,42,2,3,Promedio
+2,Female,37,30,20,0,2,Conservadores
+3,Female,64,24,18,0,2,Conservadores
+4,Male,46,77,20,3,0,Ahorradores de alto ingreso
+5,Male,46,57,45,2,3,Promedio
+6,Male,30,57,57,2,1,Jóvenes gastadores
+7,Male,26,23,70,1,1,Jóvenes gastadores
+8,Female,32,80,74,4,4,VIP
+9,Female,22,85,81,4,4,VIP
+10,Female,23,36,81,1,1,Jóvenes gastadores
+11,Female,19,31,70,1,1,Jóvenes gastadores
+12,Female,24,92,90,4,4,VIP
+13,Male,35,76,21,3,0,Ahorradores de alto ingreso
+14,Male,45,62,36,2,3,Promedio
+15,Male,35,93,89,4,4,VIP
+16,Male,29,78,87,4,4,VIP
+17,Female,29,28,62,1,1,Jóvenes gastadores
+18,Female,40,98,20,3,0,Ahorradores de alto ingreso
+19,Male,45,57,51,2,3,Promedio
+20,Female,33,26,99,1,1,Jóvenes gastadores
+21,Female,46,57,45,2,3,Promedio
+22,Female,48,17,23,0,2,Conservadores
+23,Male,35,79,21,3,0,Ahorradores de alto ingreso
+24,Male,39,49,55,2,3,Promedio
+25,Male,19,24,69,1,1,Jóvenes gastadores
+26,Female,24,15,72,1,1,Jóvenes gastadores
+27,Female,39,57,58,2,3,Promedio
+28,Male,26,18,94,1,1,Jóvenes gastadores
+29,Female,56,59,52,2,3,Promedio
+30,Female,39,78,20,3,0,Ahorradores de alto ingreso
+31,Male,37,27,16,0,2,Conservadores
+32,Female,53,23,24,0,2,Conservadores
+33,Female,21,25,74,1,1,Jóvenes gastadores
+34,Female,40,42,38,2,3,Promedio
+35,Female,34,74,22,3,0,Ahorradores de alto ingreso
+36,Female,35,39,44,2,3,Promedio
+37,Female,53,86,9,3,0,Ahorradores de alto ingreso
+38,Female,43,87,14,3,0,Ahorradores de alto ingreso
+39,Female,39,102,14,3,0,Ahorradores de alto ingreso
+40,Female,42,67,42,2,3,Promedio
+41,Male,59,50,46,2,3,Promedio
+42,Female,29,66,76,4,4,VIP
+43,Female,22,24,78,1,1,Jóvenes gastadores
+44,Male,41,16,12,0,2,Conservadores
+45,Female,30,56,51,2,1,Jóvenes gastadores
+46,Male,37,86,94,4,4,VIP
+47,Female,49,31,28,0,2,Conservadores
+48,Male,45,22,19,0,2,Conservadores
+49,Male,28,92,27,3,0,Ahorradores de alto ingreso
+50,Female,47,54,58,2,3,Promedio
+51,Male,42,59,48,2,3,Promedio
+52,Female,32,79,86,4,4,VIP
+53,Male,33,29,21,0,2,Conservadores
+54,Female,50,49,50,2,3,Promedio
+55,Female,60,37,49,2,3,Promedio
+56,Female,46,50,49,2,3,Promedio
+57,Male,33,94,6,3,0,Ahorradores de alto ingreso
+58,Female,48,66,53,2,3,Promedio
+59,Female,30,78,82,4,4,VIP
+60,Female,62,62,52,2,3,Promedio
+61,Female,22,80,74,4,4,VIP
+62,Female,56,55,44,2,3,Promedio
+63,Female,41,23,24,0,2,Conservadores
+64,Female,46,30,13,0,2,Conservadores
+65,Female,55,19,18,0,2,Conservadores
+66,Male,35,51,62,2,1,Jóvenes gastadores
+67,Female,24,27,80,1,1,Jóvenes gastadores
+68,Male,37,85,79,4,4,VIP
+69,Male,39,47,41,2,3,Promedio
+70,Male,42,90,15,3,0,Ahorradores de alto ingreso
+71,Female,19,21,74,1,1,Jóvenes gastadores
+72,Male,18,54,52,2,1,Jóvenes gastadores
+73,Female,57,79,18,3,0,Ahorradores de alto ingreso
+74,Female,26,35,81,1,1,Jóvenes gastadores
+75,Male,50,55,52,2,3,Promedio
+76,Female,26,59,56,2,1,Jóvenes gastadores
+77,Male,50,27,22,0,2,Conservadores
+78,Female,38,95,20,3,0,Ahorradores de alto ingreso
+79,Female,48,62,39,2,3,Promedio
+80,Male,63,42,48,2,3,Promedio
+81,Female,52,21,21,0,2,Conservadores
+82,Female,40,58,41,2,3,Promedio
+83,Female,25,36,99,1,1,Jóvenes gastadores
+84,Female,34,78,95,4,4,VIP
+85,Female,40,73,82,4,4,VIP
+86,Male,24,48,50,2,1,Jóvenes gastadores
+87,Female,43,76,15,3,0,Ahorradores de alto ingreso
+88,Male,21,34,83,1,1,Jóvenes gastadores
+89,Male,36,76,76,4,4,VIP
+90,Female,25,26,78,1,1,Jóvenes gastadores
+91,Male,56,21,10,0,2,Conservadores
+92,Female,37,86,22,3,0,Ahorradores de alto ingreso
+93,Female,52,59,56,2,3,Promedio
+94,Male,38,25,19,0,2,Conservadores
+95,Male,52,27,18,0,2,Conservadores
+96,Male,29,78,96,4,4,VIP
+97,Male,44,93,14,3,0,Ahorradores de alto ingreso
+98,Male,46,22,24,0,2,Conservadores
+99,Female,48,30,15,0,2,Conservadores
+100,Female,32,59,62,2,4,VIP
+101,Female,27,30,17,0,2,Conservadores
+102,Male,40,31,14,0,2,Conservadores
+103,Female,45,81,14,3,0,Ahorradores de alto ingreso
+104,Female,37,74,14,3,0,Ahorradores de alto ingreso
+105,Female,56,42,52,2,3,Promedio
+106,Female,46,89,14,3,0,Ahorradores de alto ingreso
+107,Male,53,31,18,0,2,Conservadores
+108,Female,22,21,65,1,1,Jóvenes gastadores
+109,Female,51,49,41,2,3,Promedio
+110,Female,50,86,22,3,0,Ahorradores de alto ingreso
+111,Male,33,85,92,4,4,VIP
+112,Female,48,25,14,0,2,Conservadores
+113,Male,29,74,88,4,4,VIP
+114,Male,39,85,8,3,0,Ahorradores de alto ingreso
+115,Male,24,24,76,1,1,Jóvenes gastadores
+116,Female,36,61,56,2,3,Promedio
+117,Female,23,21,96,1,1,Jóvenes gastadores
+118,Female,18,18,80,1,1,Jóvenes gastadores
+119,Female,40,89,20,3,0,Ahorradores de alto ingreso
+120,Male,49,30,18,0,2,Conservadores
+121,Female,30,29,77,1,1,Jóvenes gastadores
+122,Male,41,65,52,2,3,Promedio
+123,Male,43,65,12,3,0,Ahorradores de alto ingreso
+124,Male,33,77,9,3,0,Ahorradores de alto ingreso
+125,Female,42,24,14,0,2,Conservadores
+126,Female,44,32,11,0,2,Conservadores
+127,Female,34,93,69,4,4,VIP
+128,Male,22,89,23,3,0,Ahorradores de alto ingreso
+129,Female,40,64,48,2,3,Promedio
+130,Male,24,33,73,1,1,Jóvenes gastadores
+131,Female,30,67,87,4,4,VIP
+132,Female,34,25,94,1,1,Jóvenes gastadores
+133,Female,57,48,60,2,3,Promedio
+134,Male,40,90,21,3,0,Ahorradores de alto ingreso
+135,Female,20,19,70,1,1,Jóvenes gastadores
+136,Male,54,80,24,3,0,Ahorradores de alto ingreso
+137,Male,53,30,24,0,2,Conservadores
+138,Male,54,68,46,2,3,Promedio
+139,Male,21,24,89,1,1,Jóvenes gastadores
+140,Male,52,76,31,3,3,Promedio
+141,Male,34,78,66,4,4,VIP
+142,Female,18,86,88,4,4,VIP
+143,Female,46,87,83,4,4,VIP
+144,Male,30,35,77,1,1,Jóvenes gastadores
+145,Male,18,62,54,2,1,Jóvenes gastadores
+146,Female,51,18,14,0,2,Conservadores
+147,Male,42,27,18,0,2,Conservadores
+148,Female,51,45,58,2,3,Promedio
+149,Female,42,54,45,2,3,Promedio
+150,Female,46,57,57,2,3,Promedio
+151,Male,35,85,83,4,4,VIP
+152,Female,28,79,89,4,4,VIP
+153,Male,53,63,46,2,3,Promedio
+154,Female,45,27,23,0,2,Conservadores
+155,Female,55,26,23,0,2,Conservadores
+156,Female,27,30,75,1,1,Jóvenes gastadores
+157,Female,27,66,85,4,4,VIP
+158,Male,61,59,43,2,3,Promedio
+159,Female,36,24,23,0,2,Conservadores
+160,Female,38,38,48,2,3,Promedio
+161,Male,22,97,84,4,4,VIP
+162,Male,37,79,6,3,0,Ahorradores de alto ingreso
+163,Female,39,96,84,4,4,VIP
+164,Male,37,85,75,4,4,VIP
+165,Female,27,19,67,1,1,Jóvenes gastadores
+166,Male,36,26,73,1,1,Jóvenes gastadores
+167,Male,52,56,49,2,3,Promedio
+168,Female,23,19,67,1,1,Jóvenes gastadores
+169,Female,41,97,90,4,4,VIP
+170,Female,30,27,71,1,1,Jóvenes gastadores
+171,Female,26,24,72,1,1,Jóvenes gastadores
+172,Male,26,58,45,2,1,Jóvenes gastadores
+173,Male,39,35,20,0,2,Conservadores
+174,Female,20,34,78,1,1,Jóvenes gastadores
+175,Female,45,105,28,3,0,Ahorradores de alto ingreso
+176,Male,29,93,80,4,4,VIP
+177,Female,44,62,40,2,3,Promedio
+178,Female,23,27,90,1,1,Jóvenes gastadores
+179,Female,47,84,23,3,0,Ahorradores de alto ingreso
+180,Male,29,84,75,4,4,VIP
+181,Female,36,21,23,0,2,Conservadores
+182,Female,20,30,82,1,1,Jóvenes gastadores
+183,Male,28,89,6,3,0,Ahorradores de alto ingreso
+184,Male,48,52,38,2,3,Promedio
+185,Female,43,99,11,3,0,Ahorradores de alto ingreso
+186,Female,44,53,47,2,3,Promedio
+187,Male,62,62,49,2,3,Promedio
+188,Male,37,44,52,2,3,Promedio
+189,Female,62,54,51,2,3,Promedio
+190,Female,44,60,55,2,3,Promedio
+191,Male,43,61,50,2,3,Promedio
+192,Female,34,79,86,4,4,VIP
+193,Female,43,24,17,0,2,Conservadores
+194,Female,31,87,86,4,4,VIP
+195,Male,26,32,82,1,1,Jóvenes gastadores
+196,Female,30,51,53,2,1,Jóvenes gastadores
+197,Female,49,28,17,0,2,Conservadores
+198,Female,31,67,48,2,4,VIP
+199,Male,37,96,71,4,4,VIP
+200,Female,40,74,46,2,3,Promedio

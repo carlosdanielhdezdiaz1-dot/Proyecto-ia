@@ -1,0 +1,5 @@
+cluster,clientes,Recencia (días),Frecuencia,Monetario (CUP),segmento,estrategia
+0,87,196.0,1.0,321.7,Perdidos,Campaña de recuperación de bajo costo y encuesta breve para entender el motivo de abandono.
+1,124,47.0,5.0,2425.7,Ocasionales,"Campañas de frecuencia, recordatorios personalizados y promociones por segunda compra."
+2,68,6.0,14.0,11131.6,Fieles,"Programa de puntos, beneficios exclusivos y venta cruzada de mayor valor; son el grupo que sostiene la facturación."
+3,121,82.0,2.0,1135.6,En riesgo,Reactivación con un incentivo relevante y contacto personalizado antes de que migren a perdidos.

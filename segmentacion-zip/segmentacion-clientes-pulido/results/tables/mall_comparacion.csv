@@ -1,0 +1,5 @@
+algoritmo,k,silhouette,davies_bouldin,calinski_harabasz,ARI_vs_real,estabilidad_ARI,ruido_%,detalle
+K-Means,5,0.4901,0.7584,197.3385,0.841,0.9942,0.0,
+Jerárquico (Ward),5,0.4833,0.8339,173.7283,1.0,1.0,0.0,
+GMM,5,0.4833,0.8339,173.7283,1.0,1.0,0.0,
+DBSCAN,5,0.5687,0.6616,249.5194,0.7597,1.0,16.0,"eps=0.55, min_samples=8"
